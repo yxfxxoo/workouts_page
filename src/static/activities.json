@@ -41038,5 +41038,21 @@
 "elevation_gain": 427.0,
 "source": "strava",
 "streak": 3
+},
+{
+"run_id": 21161901643,
+"name": "\u5d82\u9876",
+"distance": 7191.5,
+"moving_time": "2:10:16",
+"type": "Hike",
+"start_date": "2026-11-29 05:28:34+00:00",
+"start_date_local": "2026-11-29 13:28:34",
+"location_country": "\u56ed\u5c71\u8857\u9053, \u9f99\u5c97\u533a, \u6df1\u5733\u5e02, \u5e7f\u4e1c\u7701, 518100, \u4e2d\u56fd",
+"summary_polyline": "ox_iCkwexTEKJBAAMEWWe@]IMg@USQOWOi@Ya@I_@KYe@e@c@m@_@SKCWAi@F_@EMKISGUQc@oAeA[Me@IsACQIKKKYIe@?IEM@M?a@FWCUo@}@KUMMiA]SQEKKaAHeA@y@[eB@KGiAKUQ[IQEo@Sk@ECGq@Sa@AWKSQMM[W]GCc@g@KQ}@oAQOYQOUCIGgAa@yAm@o@_@i@_@a@GEaAUWKk@Ia@Bo@CW@K@YLCZNn@B^@\\CN[^[h@YNYRMTIXGFATH\\C\\MRa@ZW^Kh@ALIT?h@Wt@I~AEXADKFO@c@SQSSg@]]IGMQc@[SEu@q@IUE_@Sa@KGQCB@IAUKc@c@c@?SOKO?OHg@?KK[a@_AWQYCGIESJa@JMBMv@yABK?[GS?MUu@MSAKWIGAS@YCOGECGKCSKYQEc@BGKFMt@y@VS`@m@jBkAfAWDEx@mBHQf@[NEP?hA\\|@Ld@BRELMVIVERApAVP?PGBEXFL^BBCA@AI[GGICUDB@EB_@BMIu@Qc@?]FUNYL]Cm@KU?}@]I@_@CYHBESTOXk@zAMPeAXqAr@i@b@_@j@mAlAEF@PD@N@VAH@FFRp@NFl@HBAVBX^Z|@DV@f@u@`BQVELAL?HDHPJDADDNFHHb@~@H^Gh@?NJPJFZDNFXZJDd@JNHT^@ZJXRLZZPJRFPLNRf@f@^r@^\\RBJGBEBi@FYDeANa@Dq@F[?YBIBE@@JSz@}@De@Ec@Ng@Z_@j@c@r@eABM@]SuADWf@S^?f@BVEd@DRDr@Rh@HPJVTP^b@f@Xh@Tv@F\\DdAVVLBHFXb@zApBd@~@T`@Vp@d@dBLv@d@bAR|BRdAOpBF|@LZLPNF`@F^Nh@j@T^DP?NKr@Bj@FZRh@VPb@@BFNEdAFLDLHXZj@d@LJLNTv@FFTJNBXIR?`@FXHv@`A`@|@FHDPNTRj@NVf@`@PDNH`@b@\\XHB",
+"average_heartrate": 91.7,
+"average_speed": 0.92,
+"elevation_gain": 383.0,
+"source": "strava",
+"streak": 4
 }
 ]
