@@ -41262,5 +41262,21 @@
 "elevation_gain": 19.0,
 "source": "strava",
 "streak": 3
+},
+{
+"run_id": 21316588481,
+"name": "\u4e8c\u7ebf\u5173",
+"distance": 24018.3,
+"moving_time": "2:17:36",
+"type": "Run",
+"start_date": "2026-12-12 07:05:39+00:00",
+"start_date_local": "2026-12-12 15:05:39",
+"location_country": "\u6df1\u5733\u7ecf\u6d4e\u7279\u533a\u7ba1\u7406\u7ebf\u7eff\u9053, \u56ed\u5c71\u8857\u9053, \u9f99\u5c97\u533a, \u6df1\u5733\u5e02, \u5e7f\u4e1c\u7701, 518100, \u4e2d\u56fd",
+"summary_polyline": "k{}hC{icxTwCiAdBaCc@}Cj@c@nAIr@m@BgB~AeDbFqBpCz@v@yArCa@p@cAYq@gBc@[cCmDhAyCoCPuD_AwAMaA`CuGxAoH?_Ai@a@{Br@aAQ_@_ABuCkBiDe@BmBdBk@E{CeGMw@d@sA}@qAwBDwBrAk@[i@yAiD_@e@Ri@nAs@LsBwCoED{@[mB{BOmAXsAbBwBvBe@vBpA~A{A`@{@uAgCAi@~DsFjCaCvFwDxHsCjDqBiFxC{HtCsEbDoH~IFr@nAzB_@x@kB~AkBoA_Ch@iB|BOfB~BhD~@ZpEDfBjCt@ErAgB|CVb@ZJ~@z@\\nBoA|BCp@hA_@nB`DvGt@LhCeBnB`DAxCd@`At@VrBw@l@JJv@_ApC[tDuBdGBnA~@zASrD|CnCdDkA`@n@D~AfB\\Vn@o@jAgDf@m@pA_CaAwDjA_Av@qAnC@hA[z@_D`Ad@~CiBlCjIvDvBrCOt@c@RqDMuAnBf@rBWlDvDjHMr@u@TyB}AyCp@oCcAkA?uF`Fy@IeBmAy@HiD|C}A~B?bAfChCJnA}GnYY|Ij@`BrAR`CtBpBn@~CQ~B`BfCpDhB\\MjDv@fCe@h@iAI{CqDkBu@_BtAhAn@hG|Eb@bBz@t@xBv@TjCuAxBb@f@pBv@p@yA~AwAz@KjAlAlD_BnA`@dAhA\\fAErBzBbBf@AfAsApAER}@_By@_@kCqAC][Mk@R{Aq@k@WwA{@s@^a@rAbC~@~@?zB`C]`@VXx@YlANXzBTzAe@`Ax@xBn@p@tAEvBsD`IEjAn@vAbH`IdE\\f@\\zClEPjB_@gCsCuDmFw@kIwKNgBdD_HHuBk@yAuBk@qA}@yA^uBOIcDo@YuAd@c@MB_C}@o@_@{Aq@k@e@DGXp@b@`@bBz@t@QpB^h@vAF\\jC`Bn@I|@gBNu@hAc@HcC{ASyDcAmAcAc@oAN_CjAo@gA_AGkB`Bs@~Aw@WuAqApA_COcCwBu@gAcAc@{AcG{EgAq@dAeA^AdBl@~CtD`AJf@q@w@{CRkCwBq@oD{EiBu@yEE_CuBsBc@g@uAH_JlHaZOcAoCgDb@wAfFkF~@IxAbAbAJnFyEjAC|C`AhDg@bBvA`Am@_EcJ^eCk@_CXu@jA{@nDLl@cAmCoDqHaD?a@|AiB_@kD",
+"average_heartrate": 150.1,
+"average_speed": 2.909,
+"elevation_gain": 492.0,
+"source": "strava",
+"streak": 1
 }
 ]
