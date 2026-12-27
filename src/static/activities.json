@@ -24337,7 +24337,7 @@
 },
 {
 "run_id": 10282132009,
-"name": "NANSHAN HALF MARATHON",
+"name": "\u5357\u5c71\u534a\u7a0b\u9a6c\u62c9\u677e",
 "distance": 21197.2,
 "moving_time": "1:25:56",
 "type": "Run",
@@ -36593,7 +36593,7 @@
 },
 {
 "run_id": 16735930832,
-"name": "2025\u5357\u5c71\u534a\u7a0b\u9a6c\u62c9\u677e\nNANSHAN HALF MARATHON",
+"name": "\u5357\u5c71\u534a\u7a0b\u9a6c\u62c9\u677e",
 "distance": 21322.1,
 "moving_time": "1:27:07",
 "type": "Run",
@@ -41340,6 +41340,38 @@
 "average_heartrate": 173.6,
 "average_speed": 3.943,
 "elevation_gain": 92.0,
+"source": "strava",
+"streak": 1
+},
+{
+"run_id": 21470154280,
+"name": "\u4e09\u6d32\u7530",
+"distance": 5596.9,
+"moving_time": "1:01:52",
+"type": "Hike",
+"start_date": "2026-12-26 04:22:02+00:00",
+"start_date_local": "2026-12-26 12:22:02",
+"location_country": "\u5927\u76d0\u7ebf, \u76d0\u7530\u8857\u9053, \u76d0\u7530\u533a, \u6df1\u5733\u5e02, \u5e7f\u4e1c\u7701, 518000, \u4e2d\u56fd",
+"summary_polyline": "{y}hCwphxTBWCSGIQEOPKrAS~AQv@IJOFk@?mBk@IEGKCKEqAGIWIULCFWr@U`@SDSKIO?IFKd@m@Ve@N_APq@REh@Jb@@PIT[DO@UG[Us@AKHSPGZ?VGLOJe@LKd@CRMZ{@PK|@SNODI?Q_@oAAOFQZc@PMRGv@INS`@{Ap@aAHQ@SCEOKYDW`@Uj@ORUBUMG]BQDGPO`Am@JQ?MCGOEK@SNKN{@h@QBKJc@HiA\\k@Li@^KNa@d@g@TY^IVCdAMfBEREHQFI@qACc@De@^ITKJIBWAiAUOBMJENClAU~AWh@G?MECQFMZg@Fg@?WMg@_@u@AI@IGSBEE?BBADB@A?@AAEAB?CCACA@BE@A?Um@CMBc@BINSLINCR@`@JRNZL\\Zn@?LEBELUJ]BkAFUHMLQd@QHKV_Ab@s@DOH}@Vw@D]R]NMTKd@IPILQJ_@BUDO@YPs@Jy@ASEUUe@IGAGU[a@a@GAQFIFATHNd@TRRHJFXE\\[`@e@XONUJQBsACWJKPKbBEJIBOICCCg@DkAFQl@{@HU?Wo@sAYaBSe@c@u@Ui@U[a@Ue@MKGUWIWG]IwAMYOIY?SJSPSBMCMKKQa@iAG]LWJGJAh@@PEFKDQ[_ACSNc@\\Kf@Bf@NVBLCPEn@[|@g@t@WN?FDTTJPTXJVb@v@HLf@\\l@Pf@Aj@OTAPBd@h@`@DNCd@?FB@N?@EGE?AEBDAEAH?G?FBBABCK@HCGBC@?AC@D?QIAP[?VMNBF@NCSy@FYSE@Ql@HNARGRKNe@@IDSl@_@z@ORGRMTGv@?^@J?J[p@K^WX[POAQKc@e@GBBBAE@@C@@@CIC@@D@AGAIB@N",
+"average_heartrate": 119.0,
+"average_speed": 1.508,
+"elevation_gain": 257.0,
+"source": "strava",
+"streak": 1
+},
+{
+"run_id": 21470154314,
+"name": "\u4e09\u6d32\u7530",
+"distance": 3820.9,
+"moving_time": "0:16:42",
+"type": "Run",
+"start_date": "2026-12-26 05:30:39+00:00",
+"start_date_local": "2026-12-26 13:30:39",
+"location_country": "\u5927\u76d0\u7ebf, \u76d0\u7530\u8857\u9053, \u76d0\u7530\u533a, \u6df1\u5733\u5e02, \u5e7f\u4e1c\u7701, 518000, \u4e2d\u56fd",
+"summary_polyline": "yg~hCwajxTAXINF^VfAd@dABVARCFo@z@MVExA?NJTJDLCHGFg@?u@H]^O~@@l@K|@k@VSFKDK@QAOEMUUc@WQOAQFOLETFLFRVZb@LXJ^?^G\\GRKr@K^GZ?RCLKNMHMDS?YFKDSTEJGXOb@G|@Mj@Qb@Y^Wp@q@b@GHELMh@?d@E\\IZOVMF[DQEg@Uu@g@e@MM@WLIFOXELFj@d@`Ab@x@FLH\\@XCXITW`@EN?LHNL@RIHSN_AL_CDMFETGtANJANG`@e@VQr@Cz@BXCHIDUPoDH[HM~@m@x@iALGVEb@MtA[n@Sp@e@\\_@FCL?DD@FEPKLiAv@GJAL@^DJJFLBZELOHYVs@HMFCLBDDBNAPGNORO\\W\\KZIZOXMDm@H[LKFUd@E\\?LX~@?\\GJEBu@L]LMRG\\EJKHa@@KDQRELCTGHMFWAYDOJCJ?LFZTz@ANETOR[J[Ck@MQFIJIXMxAOVQNi@j@ALDRHHJDZAZ_@Nk@NWJGL?HJBP@bAFLHHr@VbBVXAJGFKL_@TuDBODQ",
+"average_heartrate": 161.3,
+"average_speed": 3.813,
+"elevation_gain": 1.0,
 "source": "strava",
 "streak": 1
 }
